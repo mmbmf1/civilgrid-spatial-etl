@@ -1,0 +1,4855 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:2227"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 0,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158536.4051177306,
+            1945878.1199160563
+          ],
+          [
+            6158583.0300246002,
+            1945797.2598508685
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 0,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158963.4628058607,
+            1948793.662412338
+          ],
+          [
+            6158948.4110004045,
+            1948785.2519960538
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 1,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158855.3705389872,
+            1948255.3091991472
+          ],
+          [
+            6158900.1414469425,
+            1948177.2348892195
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 2,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158900.1414469425,
+            1948177.2348892195
+          ],
+          [
+            6159031.9758293442,
+            1947947.3341287752
+          ],
+          [
+            6159037.4387449371,
+            1947937.8079022029
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 3,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158357.5552946255,
+            1948445.2113367708
+          ],
+          [
+            6158613.124964104,
+            1948592.1929985285
+          ],
+          [
+            6158615.725352305,
+            1948593.6884023668
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 4,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "27",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158615.725352305,
+            1948593.6884023668
+          ],
+          [
+            6158656.4680482922,
+            1948617.1201141006
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 5,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "27",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159336.7228889056,
+            1948109.4296066514
+          ],
+          [
+            6159155.1520572919,
+            1948426.063451367
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 6,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "72",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159155.1520572919,
+            1948426.063451367
+          ],
+          [
+            6158984.5254295403,
+            1948723.6123626761
+          ],
+          [
+            6158979.5507019404,
+            1948732.2875412044
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 7,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "72",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158979.5507019404,
+            1948732.2875412044
+          ],
+          [
+            6158948.4110004045,
+            1948785.2519960538
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 8,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "72",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158695.2570518507,
+            1947781.7986958118
+          ],
+          [
+            6158651.7253143154,
+            1947863.8638111381
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 9,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158469.4599301154,
+            1948184.7204160318
+          ],
+          [
+            6158432.1312644565,
+            1948250.7307751118
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 10,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158533.7538025882,
+            1947332.4639949931
+          ],
+          [
+            6158506.270917818,
+            1947381.073144159
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 11,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158506.270917818,
+            1947381.073144159
+          ],
+          [
+            6158418.4006864941,
+            1947534.0045792223
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 12,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158201.2994856359,
+            1946503.7485151922
+          ],
+          [
+            6158192.3526547896,
+            1946485.95032353
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 13,
+        "type": "Gravity Main",
+        "mat": "OTH",
+        "width": "0",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158626.6699556895,
+            1947169.2566630198
+          ],
+          [
+            6158566.2793281367,
+            1947277.0467894175
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 14,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158461.0972004039,
+            1945947.6830873159
+          ],
+          [
+            6158487.4872364476,
+            1945963.0058913347
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 15,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158338.4756489489,
+            1947679.1325532515
+          ],
+          [
+            6158289.9901814163,
+            1947764.8548129254
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 16,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158289.9901814163,
+            1947764.8548129254
+          ],
+          [
+            6158192.0540254451,
+            1947932.6270957757
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 17,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158192.0540254451,
+            1947932.6270957757
+          ],
+          [
+            6158181.563888941,
+            1947950.2241713975
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 18,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157996.1397203403,
+            1948238.3406869434
+          ],
+          [
+            6158006.2230323367,
+            1948244.3515016912
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 19,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158559.5972367823,
+            1947644.3101305787
+          ],
+          [
+            6158686.6819418147,
+            1947716.6341331536
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 20,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158487.4872364476,
+            1945963.0058913347
+          ],
+          [
+            6158512.3047721852,
+            1945919.8852476371
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 21,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158512.3047721852,
+            1945919.8852476371
+          ],
+          [
+            6158536.4051177306,
+            1945878.1199160563
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 22,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158981.6035650363,
+            1947830.1014311106
+          ],
+          [
+            6158956.6252684472,
+            1947873.6912339418
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 23,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158753.0509001277,
+            1947672.4993860687
+          ],
+          [
+            6158732.1975952052,
+            1947710.6466151336
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 24,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158756.9338030433,
+            1946944.5871907743
+          ],
+          [
+            6158727.5427855598,
+            1946997.1008592816
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 25,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158095.9918816527,
+            1948093.767830878
+          ],
+          [
+            6158016.2804269353,
+            1948227.4808024813
+          ],
+          [
+            6158006.2230323367,
+            1948244.3515016912
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 26,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158181.563888941,
+            1947950.2241713975
+          ],
+          [
+            6158095.9918816527,
+            1948093.767830878
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 27,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159937.2358708298,
+            1945615.653015099
+          ],
+          [
+            6159780.1794260861,
+            1945886.8089375396
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 28,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157470.218266122,
+            1947823.8694119425
+          ],
+          [
+            6157458.2438806128,
+            1947844.2617572527
+          ],
+          [
+            6157454.4459878756,
+            1947851.9136439648
+          ],
+          [
+            6157451.5152193643,
+            1947858.9398758821
+          ],
+          [
+            6157448.4961964143,
+            1947866.1176822709
+          ],
+          [
+            6157445.6648370633,
+            1947874.4470610828
+          ],
+          [
+            6157442.198964417,
+            1947886.6133741168
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 29,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157303.4896027688,
+            1947990.359541734
+          ],
+          [
+            6157370.4169627139,
+            1947870.5130103561
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 30,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157436.0021333462,
+            1947760.5417863941
+          ],
+          [
+            6157559.773211835,
+            1947540.9687599232
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 31,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157559.773211835,
+            1947540.9687599232
+          ],
+          [
+            6157562.8936122656,
+            1947538.6528199958
+          ],
+          [
+            6157565.6475436417,
+            1947536.3933104309
+          ],
+          [
+            6157568.1691920543,
+            1947534.0153627549
+          ],
+          [
+            6157569.7663016608,
+            1947532.397255983
+          ],
+          [
+            6157571.8788301703,
+            1947530.1147805201
+          ],
+          [
+            6157574.00284163,
+            1947527.3598651264
+          ],
+          [
+            6157574.9500182047,
+            1947526.0639361201
+          ],
+          [
+            6157578.6094596898,
+            1947520.2319274812
+          ],
+          [
+            6157612.3446284579,
+            1947462.8668913662
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 32,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157595.6195897441,
+            1947620.0096073342
+          ],
+          [
+            6157668.9396532662,
+            1947492.874377592
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 33,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157668.9396532662,
+            1947492.874377592
+          ],
+          [
+            6157713.6518342923,
+            1947415.156694198
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 34,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157713.6518342923,
+            1947415.156694198
+          ],
+          [
+            6157767.2130790427,
+            1947321.8534138657
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 35,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157767.2130790427,
+            1947321.8534138657
+          ],
+          [
+            6157837.985247449,
+            1947197.7004612263
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 36,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157802.7208865285,
+            1947173.6946039989
+          ],
+          [
+            6157837.985247449,
+            1947197.7004612263
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 37,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 38,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157779.2570240302,
+            1947187.0721995616
+          ],
+          [
+            6157802.7208865285,
+            1947173.6946039989
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 38,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 39,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157149.1523052389,
+            1948403.2720583905
+          ],
+          [
+            6157129.9571340894,
+            1948427.0643306172
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 39,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157179.2411631942,
+            1948207.7311292181
+          ],
+          [
+            6157067.8191417968,
+            1948398.3964082513
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 40,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157362.4255016735,
+            1948025.5035002914
+          ],
+          [
+            6157185.8782820357,
+            1948333.9050789597
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 41,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157067.8191417968,
+            1948398.3964082513
+          ],
+          [
+            6157096.4480185993,
+            1948407.926901635
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 42,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 43,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157096.4480185993,
+            1948407.926901635
+          ],
+          [
+            6157129.9571340894,
+            1948427.0643306172
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 43,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 44,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157217.7322281357,
+            1948139.1476128343
+          ],
+          [
+            6157303.4896027688,
+            1947990.359541734
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 44,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 45,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157442.198964417,
+            1947886.6133741168
+          ],
+          [
+            6157362.4255016735,
+            1948025.5035002914
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 45,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 46,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157612.3446284579,
+            1947462.8668913662
+          ],
+          [
+            6157657.3251816677,
+            1947384.7122010454
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 46,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 47,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157845.651575515,
+            1947090.3371685036
+          ],
+          [
+            6157802.7208865285,
+            1947173.6946039989
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 47,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 48,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157869.7223936059,
+            1947047.8759722211
+          ],
+          [
+            6157845.651575515,
+            1947090.3371685036
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 48,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 49,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157906.8217252707,
+            1947056.0186736567
+          ],
+          [
+            6157897.8706286931,
+            1947051.0869249469
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 49,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 50,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157897.8706286931,
+            1947051.0869249469
+          ],
+          [
+            6157887.4946663948,
+            1947045.0052442034
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 50,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 51,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158691.2984354226,
+            1947058.8202168839
+          ],
+          [
+            6158677.5940664494,
+            1947083.1951653338
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 51,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 52,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157887.4946663948,
+            1947045.0052442034
+          ],
+          [
+            6157869.7223936059,
+            1947047.8759722211
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 52,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 53,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157917.7708490901,
+            1947062.371351253
+          ],
+          [
+            6157906.8217252707,
+            1947056.0186736567
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 53,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 54,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157967.3934583692,
+            1946878.1689821151
+          ],
+          [
+            6157869.7223936059,
+            1947047.8759722211
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 54,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 55,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158003.2280287417,
+            1946889.0967826636
+          ],
+          [
+            6157994.6230600774,
+            1946883.9235646669
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 55,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 56,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158013.915998254,
+            1946895.6125176437
+          ],
+          [
+            6158003.2280287417,
+            1946889.0967826636
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 56,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 57,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157994.6230600774,
+            1946883.9235646669
+          ],
+          [
+            6157983.5246583503,
+            1946877.6466743113
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 57,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 58,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157983.5246583503,
+            1946877.6466743113
+          ],
+          [
+            6157967.3934583692,
+            1946878.1689821151
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 58,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 59,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158047.5117366705,
+            1946738.9153396685
+          ],
+          [
+            6157967.3934583692,
+            1946878.1689821151
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 59,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 60,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158094.0139355566,
+            1946752.9313888906
+          ],
+          [
+            6158082.8833816452,
+            1946747.1436707575
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 60,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 61,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158082.8833816452,
+            1946747.1436707575
+          ],
+          [
+            6158074.5136486823,
+            1946742.6659893766
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 61,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 62,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158074.5136486823,
+            1946742.6659893766
+          ],
+          [
+            6158064.2928697458,
+            1946736.8858171871
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 62,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 63,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158064.2928697458,
+            1946736.8858171871
+          ],
+          [
+            6158047.5117366705,
+            1946738.9153396685
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 63,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 64,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157500.3524058107,
+            1947505.487859759
+          ],
+          [
+            6157559.773211835,
+            1947540.9687599232
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 64,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 65,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157423.9673967827,
+            1947460.8242351452
+          ],
+          [
+            6157500.3524058107,
+            1947505.487859759
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 65,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 66,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158367.4739550557,
+            1947541.4336949887
+          ],
+          [
+            6158418.4006864941,
+            1947534.0045792223
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 66,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 67,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158744.1710647456,
+            1946347.1675046107
+          ],
+          [
+            6159007.2643403914,
+            1946498.0953527477
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 67,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 68,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158418.4006864941,
+            1947534.0045792223
+          ],
+          [
+            6158732.1975952052,
+            1947710.6466151336
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 68,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 69,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157370.4169627139,
+            1947870.5130103561
+          ],
+          [
+            6157204.1912643882,
+            1947774.7317056337
+          ],
+          [
+            6157118.359424931,
+            1947725.2744553634
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 69,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 70,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159134.707983044,
+            1946285.087929552
+          ],
+          [
+            6159035.0119877802,
+            1946461.4622284684
+          ],
+          [
+            6159028.6146907676,
+            1946474.2571489629
+          ],
+          [
+            6159022.4234302156,
+            1946483.9562754058
+          ],
+          [
+            6159016.3079570131,
+            1946491.7075712448
+          ],
+          [
+            6159007.2643403914,
+            1946498.0953527477
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 70,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 71,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158727.5427855598,
+            1946997.1008592816
+          ],
+          [
+            6158711.7934731636,
+            1947024.8445669953
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 71,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 72,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159007.2643403914,
+            1946498.0953527477
+          ],
+          [
+            6159182.1343774013,
+            1946597.8087363055
+          ],
+          [
+            6159321.7249614894,
+            1946677.405034062
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 72,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 73,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157907.7229951136,
+            1946563.9754087671
+          ],
+          [
+            6158055.0789825926,
+            1946650.6760228076
+          ],
+          [
+            6158087.3833762025,
+            1946669.6835307265
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 73,
+        "type": "Gravity Main",
+        "mat": "UNK",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 74,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158583.0300246002,
+            1945797.2598508685
+          ],
+          [
+            6158593.7809873736,
+            1945778.8471601759
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 74,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 75,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159362.9922626633,
+            1946701.0185039472
+          ],
+          [
+            6159321.7249614894,
+            1946677.405034062
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 75,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 76,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158959.1307586832,
+            1949486.6704809361
+          ],
+          [
+            6158651.5454510581,
+            1949312.2056061579
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 76,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 77,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159020.5821903227,
+            1947199.8012387347
+          ],
+          [
+            6158837.8693003431,
+            1947523.2831662246
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 77,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 78,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159171.0530181872,
+            1946941.970419395
+          ],
+          [
+            6159020.5821903227,
+            1947199.8012387347
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 78,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 79,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159321.7249614894,
+            1946677.405034062
+          ],
+          [
+            6159171.0530181872,
+            1946941.970419395
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 79,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 80,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159468.947436437,
+            1946422.3527520637
+          ],
+          [
+            6159321.7249614894,
+            1946677.405034062
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 80,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 81,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159628.2213961883,
+            1946152.3073917264
+          ],
+          [
+            6159468.947436437,
+            1946422.3527520637
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 81,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 82,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159780.1794260861,
+            1945886.8089375396
+          ],
+          [
+            6159628.2213961883,
+            1946152.3073917264
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 82,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 83,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157837.985247449,
+            1947197.7004612263
+          ],
+          [
+            6158084.8059196007,
+            1947341.3980086702
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 83,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 84,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158285.7559056869,
+            1948405.8416645939
+          ],
+          [
+            6158328.9411818692,
+            1948429.6487037356
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 84,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 85,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158401.2498372616,
+            1946872.1919825133
+          ],
+          [
+            6158427.1447956264,
+            1946887.0961522164
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 85,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 86,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159601.9890612476,
+            1948241.1084793096
+          ],
+          [
+            6159344.6821905971,
+            1948095.5497147576
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 86,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "42",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 87,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158117.8852499053,
+            1947282.7895367898
+          ],
+          [
+            6158084.8059196007,
+            1947341.3980086702
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 87,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 88,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158233.6317378869,
+            1947081.742061795
+          ],
+          [
+            6158117.8852499053,
+            1947282.7895367898
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 88,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 89,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158287.3894972494,
+            1947131.6638764024
+          ],
+          [
+            6158179.900538695,
+            1947318.5607908096
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 89,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 90,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158179.900538695,
+            1947318.5607908096
+          ],
+          [
+            6158145.6906333352,
+            1947376.8700506114
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 90,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 91,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158401.7780483803,
+            1946931.2299171337
+          ],
+          [
+            6158427.1447956264,
+            1946887.0961522164
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 91,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 92,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158486.9012379665,
+            1946782.9106770381
+          ],
+          [
+            6158427.1447956264,
+            1946887.0961522164
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 92,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 93,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159045.1093332898,
+            1947924.4316181676
+          ],
+          [
+            6159037.4387449371,
+            1947937.8079022029
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 93,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 94,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158722.717006498,
+            1947030.7956706227
+          ],
+          [
+            6159020.5821903227,
+            1947199.8012387347
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 94,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "30",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 95,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158722.717006498,
+            1947030.7956706227
+          ],
+          [
+            6158711.7934731636,
+            1947024.8445669953
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 95,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 96,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159037.4387449371,
+            1947937.8079022029
+          ],
+          [
+            6159079.2418061495,
+            1947961.7793110139
+          ],
+          [
+            6159089.4881755458,
+            1947967.654955447
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 96,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 97,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159344.6821905971,
+            1948095.5497147576
+          ],
+          [
+            6159336.7228889056,
+            1948109.4296066514
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 97,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 98,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158593.7809873736,
+            1945778.8471601759
+          ],
+          [
+            6158687.5180049669,
+            1945614.3061695884
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 98,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 99,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158562.8273114441,
+            1945785.2651242034
+          ],
+          [
+            6158583.0300246002,
+            1945797.2598508685
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 99,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 100,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158087.3833762025,
+            1946669.6835307265
+          ],
+          [
+            6158047.5117366705,
+            1946738.9153396685
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 100,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 101,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158087.3833762025,
+            1946669.6835307265
+          ],
+          [
+            6158129.3586811265,
+            1946693.838010035
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 101,
+        "type": "Gravity Main",
+        "mat": "PVC",
+        "width": "16",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 102,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158100.7524439925,
+            1946646.283317744
+          ],
+          [
+            6158087.3833762025,
+            1946669.6835307265
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 102,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 103,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157623.4272404583,
+            1948290.4760579304
+          ],
+          [
+            6157442.0965658436,
+            1948606.0324770894
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 103,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 104,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158399.0730423555,
+            1946128.4251611973
+          ],
+          [
+            6158487.4872364476,
+            1945963.0058913347
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 104,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 105,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158726.2262216555,
+            1946320.5806168874
+          ],
+          [
+            6158744.1710647456,
+            1946347.1675046107
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 105,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "0",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 106,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157129.9571340894,
+            1948427.0643306172
+          ],
+          [
+            6157378.7577890223,
+            1948569.9164074762
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 106,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 107,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157675.8405289529,
+            1948054.4066711557
+          ],
+          [
+            6157481.0804192862,
+            1948392.3334497735
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 107,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 108,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157675.8405289529,
+            1948054.4066711557
+          ],
+          [
+            6157696.7164690886,
+            1948065.9463463016
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 108,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 109,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157696.7164690886,
+            1948065.9463463016
+          ],
+          [
+            6157738.1606071796,
+            1948089.2140164061
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 109,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 110,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157738.1606071796,
+            1948089.2140164061
+          ],
+          [
+            6157996.1397203403,
+            1948238.3406869434
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 110,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 111,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157789.0486290231,
+            1947998.5655860312
+          ],
+          [
+            6157738.1606071796,
+            1948089.2140164061
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 111,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 112,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157726.34141252,
+            1947963.3966929538
+          ],
+          [
+            6157675.8405289529,
+            1948054.4066711557
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 112,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 113,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157962.7149489224,
+            1947694.616753842
+          ],
+          [
+            6157874.3020677194,
+            1947849.3565840265
+          ],
+          [
+            6157789.0486290231,
+            1947998.5655860312
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 113,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 114,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157954.6926623527,
+            1947568.8322389117
+          ],
+          [
+            6157726.34141252,
+            1947963.3966929538
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 114,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 115,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157954.6926623527,
+            1947568.8322389117
+          ],
+          [
+            6158084.8059196007,
+            1947341.3980086702
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 115,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 116,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157980.7388630249,
+            1947663.9422780611
+          ],
+          [
+            6158015.5550664673,
+            1947603.3659626197
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 116,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 117,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158015.5550664673,
+            1947603.3659626197
+          ],
+          [
+            6158123.429851735,
+            1947401.4356150413
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 117,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159311.3884047307,
+            1945972.4340631582
+          ],
+          [
+            6159017.1767566307,
+            1945803.0216719457
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 118,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 119,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159017.1767566307,
+            1945803.0216719457
+          ],
+          [
+            6158916.2071539359,
+            1945744.1638499598
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 119,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 120,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158122.5384897254,
+            1946608.1501963055
+          ],
+          [
+            6158100.7524439925,
+            1946646.283317744
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 120,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 121,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158192.3526547896,
+            1946485.95032353
+          ],
+          [
+            6158122.5384897254,
+            1946608.1501963055
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 121,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 122,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157812.8375889203,
+            1948637.6298709549
+          ],
+          [
+            6157732.7491660677,
+            1948779.5386916066
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 122,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 123,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158686.6819418147,
+            1947716.6341331536
+          ],
+          [
+            6158718.3610086618,
+            1947735.0934138491
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 123,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 124,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158367.4739550557,
+            1947541.4336949887
+          ],
+          [
+            6158559.5972367823,
+            1947644.3101305787
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 124,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 125,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158145.6906333352,
+            1947376.8700506114
+          ],
+          [
+            6158418.4006864941,
+            1947534.0045792223
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 125,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 126,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158123.429851735,
+            1947401.4356150413
+          ],
+          [
+            6158367.4739550557,
+            1947541.4336949887
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 126,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 127,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158651.7253143154,
+            1947863.8638111381
+          ],
+          [
+            6158604.3110388927,
+            1947947.3308262073
+          ],
+          [
+            6158512.1114197792,
+            1948109.6375695581
+          ],
+          [
+            6158469.4599301154,
+            1948184.7204160318
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 127,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 128,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158718.3610086618,
+            1947735.0934138491
+          ],
+          [
+            6158695.2570518507,
+            1947781.7986958118
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 128,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 129,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158732.1975952052,
+            1947710.6466151336
+          ],
+          [
+            6158718.3610086618,
+            1947735.0934138491
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 129,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 130,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158837.8693003431,
+            1947523.2831662246
+          ],
+          [
+            6158753.0509001277,
+            1947672.4993860687
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 130,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 131,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158006.2230323367,
+            1948244.3515016912
+          ],
+          [
+            6158285.7559056869,
+            1948405.8416645939
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 131,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 132,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158358.393183887,
+            1949143.9625038991
+          ],
+          [
+            6158047.3728084853,
+            1949669.2294370022
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 132,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 133,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157732.7491660677,
+            1948779.5386916066
+          ],
+          [
+            6158023.8581303367,
+            1948949.2968824594
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 133,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 134,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157707.3273788346,
+            1947289.2865496112
+          ],
+          [
+            6157779.2570240302,
+            1947187.0721995616
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 134,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 135,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157657.3251816677,
+            1947384.7122010454
+          ],
+          [
+            6157687.6007115813,
+            1947335.4393394827
+          ],
+          [
+            6157689.4507735558,
+            1947331.4829830078
+          ],
+          [
+            6157691.5544439238,
+            1947326.9836486524
+          ],
+          [
+            6157695.8182150293,
+            1947317.8642453304
+          ],
+          [
+            6157699.4159769826,
+            1947309.4764677386
+          ],
+          [
+            6157703.8191835675,
+            1947298.5686823018
+          ],
+          [
+            6157707.3273788346,
+            1947289.2865496112
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 135,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 136,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6160279.8253328716,
+            1946530.6937746212
+          ],
+          [
+            6160580.5071116555,
+            1946703.359768321
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 136,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 137,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158566.2793281367,
+            1947277.0467894175
+          ],
+          [
+            6158533.7538025882,
+            1947332.4639949931
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 137,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158129.3586811265,
+            1946693.838010035
+          ],
+          [
+            6158376.7810581978,
+            1946834.5227684944
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 138,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158427.1447956264,
+            1946887.0961522164
+          ],
+          [
+            6158506.7335382337,
+            1946929.4943617939
+          ],
+          [
+            6158677.2856713459,
+            1947020.3504801432
+          ],
+          [
+            6158682.0474722777,
+            1947023.5050013571
+          ],
+          [
+            6158684.6311281817,
+            1947025.8412827069
+          ],
+          [
+            6158687.4378806958,
+            1947029.1155542259
+          ],
+          [
+            6158689.7869569622,
+            1947032.802554528
+          ],
+          [
+            6158691.084854383,
+            1947035.5089137868
+          ],
+          [
+            6158692.7928557992,
+            1947040.9127739873
+          ],
+          [
+            6158693.3837336348,
+            1947044.8474771029
+          ],
+          [
+            6158693.3732347023,
+            1947050.1319148978
+          ],
+          [
+            6158692.8427238045,
+            1947053.710319465
+          ],
+          [
+            6158691.2984354226,
+            1947058.8202168839
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 139,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158711.7934731636,
+            1947024.8445669953
+          ],
+          [
+            6158691.2984354226,
+            1947058.8202168839
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 140,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157442.0965658436,
+            1948606.0324770894
+          ],
+          [
+            6157732.7491660677,
+            1948779.5386916066
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 141,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 142,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157401.3377964366,
+            1948530.6947056514
+          ],
+          [
+            6157378.7577890223,
+            1948569.9164074762
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 142,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 143,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158426.4187543374,
+            1946748.0990668065
+          ],
+          [
+            6158376.7810581978,
+            1946834.5227684944
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 143,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 144,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158376.7810581978,
+            1946834.5227684944
+          ],
+          [
+            6158401.2498372616,
+            1946872.1919825133
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 144,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 145,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158341.1630191039,
+            1946896.3421915513
+          ],
+          [
+            6158376.7810581978,
+            1946834.5227684944
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 145,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 146,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159628.2213961883,
+            1946152.3073917264
+          ],
+          [
+            6159938.6754638311,
+            1946334.55801157
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 146,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 147,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159938.6754638311,
+            1946334.55801157
+          ],
+          [
+            6160279.8253328716,
+            1946530.6937746212
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 147,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 148,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158115.8793446822,
+            1947359.5016470223
+          ],
+          [
+            6158145.6906333352,
+            1947376.8700506114
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 148,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 149,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158687.5180049669,
+            1945614.3061695884
+          ],
+          [
+            6158570.9480415164,
+            1945547.4500039178
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 149,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "27",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 150,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158824.3402378233,
+            1945385.2692527343
+          ],
+          [
+            6158687.5180049669,
+            1945614.3061695884
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 150,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 151,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158023.8581303367,
+            1948949.2968824594
+          ],
+          [
+            6157868.0556199932,
+            1949220.2536584164
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 151,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "60",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 152,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158432.1312644565,
+            1948250.7307751118
+          ],
+          [
+            6158328.9411818692,
+            1948429.6487037356
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 152,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "54",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 153,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158084.8059196007,
+            1947341.3980086702
+          ],
+          [
+            6158115.8793446822,
+            1947359.5016470223
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 153,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 154,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158916.2071539359,
+            1945744.1638499598
+          ],
+          [
+            6158687.5180049669,
+            1945614.3061695884
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 154,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 155,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159002.0494934795,
+            1945766.0194517872
+          ],
+          [
+            6159017.1767566307,
+            1945803.0216719457
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 155,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "10",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 156,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158651.5454510581,
+            1949312.2056061579
+          ],
+          [
+            6158384.4128138861,
+            1949158.8955449325
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 156,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "72",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 157,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158384.4128138861,
+            1949158.8955449325
+          ],
+          [
+            6158358.393183887,
+            1949143.9625038991
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 157,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "72",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 158,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158600.7706520176,
+            1948732.6382429982
+          ],
+          [
+            6158598.2007762026,
+            1948718.7291511323
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 158,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 159,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158929.8114106599,
+            1946641.273855903
+          ],
+          [
+            6158794.9970472511,
+            1946877.8055078748
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 159,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 160,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158794.9970472511,
+            1946877.8055078748
+          ],
+          [
+            6158756.9338030433,
+            1946944.5871907743
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 160,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 161,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158677.5940664494,
+            1947083.1951653338
+          ],
+          [
+            6158646.6896007117,
+            1947134.8771425525
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 161,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 162,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158646.6896007117,
+            1947134.8771425525
+          ],
+          [
+            6158626.6699556895,
+            1947169.2566630198
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 162,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 163,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158328.9411818692,
+            1948429.6487037356
+          ],
+          [
+            6158216.0437696222,
+            1948624.8756529491
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 163,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "60",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 164,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159643.3286119057,
+            1946864.8400268755
+          ],
+          [
+            6159473.2059403528,
+            1946764.1368162199
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 164,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "10",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 165,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159089.4881755458,
+            1947967.654955447
+          ],
+          [
+            6159102.3762716614,
+            1947975.0456887125
+          ],
+          [
+            6159336.7228889056,
+            1948109.4296066514
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 165,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 166,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159473.2059403528,
+            1946764.1368162199
+          ],
+          [
+            6159362.9922626633,
+            1946701.0185039472
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 166,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "10",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 167,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158544.7202399988,
+            1948811.4051362008
+          ],
+          [
+            6158529.078866994,
+            1948839.3220719255
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 167,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "48",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 168,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158529.078866994,
+            1948839.3220719255
+          ],
+          [
+            6158358.393183887,
+            1949143.9625038991
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 168,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "48",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 169,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158058.5913246116,
+            1948969.1360816942
+          ],
+          [
+            6158175.8167984895,
+            1949036.0929689636
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 169,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 170,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158175.8167984895,
+            1949036.0929689636
+          ],
+          [
+            6158312.1842922894,
+            1949113.9838895414
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 170,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 171,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158153.9986180356,
+            1948731.0073181824
+          ],
+          [
+            6158099.6463645585,
+            1948822.1744480922
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 171,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "60",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 172,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158099.6463645585,
+            1948822.1744480922
+          ],
+          [
+            6158023.8581303367,
+            1948949.2968824594
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 172,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "60",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 173,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158312.1842922894,
+            1949113.9838895414
+          ],
+          [
+            6158358.393183887,
+            1949143.9625038991
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 173,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "24",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 174,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158867.2737513846,
+            1947822.4534753968
+          ],
+          [
+            6158919.9806609172,
+            1947852.6778244628
+          ],
+          [
+            6158956.6252684472,
+            1947873.6912339418
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 174,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 175,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158956.6252684472,
+            1947873.6912339418
+          ],
+          [
+            6158997.3971638503,
+            1947897.0714365791
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 175,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 176,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158997.3971638503,
+            1947897.0714365791
+          ],
+          [
+            6159045.1093332898,
+            1947924.4316181676
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 176,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 177,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158900.9721187931,
+            1948867.7465722105
+          ],
+          [
+            6158801.7009916063,
+            1949040.0316408374
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 177,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "72",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 178,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158801.7009916063,
+            1949040.0316408374
+          ],
+          [
+            6158651.5454510581,
+            1949312.2056061579
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 178,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "72",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 179,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158808.5504038101,
+            1948704.7055690472
+          ],
+          [
+            6158656.4680482922,
+            1948617.1201141006
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 179,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 180,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158656.4680482922,
+            1948617.1201141006
+          ],
+          [
+            6158598.2007762026,
+            1948718.7291511323
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 180,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "48",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 181,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158598.2007762026,
+            1948718.7291511323
+          ],
+          [
+            6158544.7202399988,
+            1948811.4051362008
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 181,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "48",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 182,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158948.4110004045,
+            1948785.2519960538
+          ],
+          [
+            6158808.5504038101,
+            1948704.7055690472
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 182,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 183,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157378.7577890223,
+            1948569.9164074762
+          ],
+          [
+            6157409.5192069253,
+            1948587.3330393741
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 183,
+        "type": "Gravity Main",
+        "mat": "C",
+        "width": "18",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 184,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157409.5192069253,
+            1948587.3330393741
+          ],
+          [
+            6157442.0965658436,
+            1948606.0324770894
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 184,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "21",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 185,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157481.0804192862,
+            1948392.3334497735
+          ],
+          [
+            6157401.3377964366,
+            1948530.6947056514
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 185,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 186,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157185.8782820357,
+            1948333.9050789597
+          ],
+          [
+            6157149.1523052389,
+            1948403.2720583905
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 186,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 187,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158504.1964504011,
+            1947315.6651440321
+          ],
+          [
+            6158533.7538025882,
+            1947332.4639949931
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 187,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 188,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158948.4110004045,
+            1948785.2519960538
+          ],
+          [
+            6158900.9721187931,
+            1948867.7465722105
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 188,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "72",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 189,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158188.2163800392,
+            1949014.3846815671
+          ],
+          [
+            6158175.8167984895,
+            1949036.0929689636
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 189,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 190,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158132.2860592762,
+            1948841.6337267419
+          ],
+          [
+            6158099.6463645585,
+            1948822.1744480922
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 190,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "12",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 191,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6158216.0437696222,
+            1948624.8756529491
+          ],
+          [
+            6158153.9986180356,
+            1948731.0073181824
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 191,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "60",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 192,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6157574.5796055868,
+            1947655.2460813201
+          ],
+          [
+            6157595.6195897441,
+            1947620.0096073342
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 192,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 193,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6159170.2577808639,
+            1946222.1963302598
+          ],
+          [
+            6159134.707983044,
+            1946285.087929552
+          ]
+        ]
+      },
+      "properties": {
+        "FID": 193,
+        "type": "Gravity Main",
+        "mat": "Reinforced Concrete Pipe",
+        "width": "15",
+        "ownedby": "SJ"
+      }
+    }
+  ]
+}

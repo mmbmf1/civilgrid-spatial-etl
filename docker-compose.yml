@@ -1,0 +1,6 @@
+services:
+  gdal:
+    image: ghcr.io/osgeo/gdal:ubuntu-small-latest
+    volumes:
+      - .:/workspace
+    working_dir: /workspace
